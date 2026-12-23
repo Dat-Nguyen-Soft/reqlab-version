@@ -1,6 +1,6 @@
 {
   "version": "0.1.4",
-  "published": false,
+  "published": true,
   "notes": "New SSL certificate verification switch and clearer network error messages.",
   "storeUrl": "ms-windows-store://pdp/?ProductId=9NXXXXXXXXXX"
 }
